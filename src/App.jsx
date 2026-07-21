@@ -1,11 +1,22 @@
 import React from 'react'
 
+import Navbar from "./components/Navbar";
+
 function App() {
   return (
-    <div>
-      <h1>Hello Portfolio</h1>
-    </div>
-  )
+    <>
+      <Navbar />
+
+      <main className="pt-20">
+        <section id="home" className="h-screen">Home</section>
+        <section id="about" className="h-screen">About</section>
+        <section id="skills" className="h-screen">Skills</section>
+        <section id="projects" className="h-screen">Projects</section>
+        <section id="education" className="h-screen">Education</section>
+        <section id="contact" className="h-screen">Contact</section>
+      </main>
+    </>
+  );
 }
 
-export default App
+export default App;
