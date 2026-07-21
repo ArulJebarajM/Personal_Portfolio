@@ -63,7 +63,7 @@ const Navbar = () => {
             onClick={() => handleClick("home")}
             className="text-2xl font-bold text-blue-600"
           >
-            Arul<span className="text-slate-900">.</span>
+            <span className="text-slate-900"></span>
           </button>
 
           {/* Desktop Menu */}
