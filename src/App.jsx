@@ -3,6 +3,7 @@ import React from 'react'
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from './components/About';
+import Skills from './components/skills';
 
 function App() {
   return (
@@ -10,6 +11,7 @@ function App() {
       <Navbar />
       <Hero/>
       <About/>
+      <Skills/>
 
       <main className="pt-20">
         <section id="home" className="h-screen">Home</section>
