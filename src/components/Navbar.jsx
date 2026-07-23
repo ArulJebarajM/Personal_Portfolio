@@ -62,9 +62,10 @@ const Navbar = () => {
           <button
             onClick={() => handleClick("home")}
             className="text-2xl font-bold text-blue-600"
-          >
-            <span className="text-slate-900"></span>
-          </button>
+          />
+           <span className="text-slate-900">
+Arul<span className="text-blue-600">.</span>
+</span>
 
           {/* Desktop Menu */}
           <nav className="hidden md:flex items-center gap-8">
