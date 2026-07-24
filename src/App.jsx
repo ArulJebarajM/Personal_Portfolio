@@ -4,6 +4,8 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from './components/About';
 import Skills from './components/skills';
+import Projects from './components/Projects';
+
 
 function App() {
   return (
@@ -12,6 +14,7 @@ function App() {
       <Hero/>
       <About/>
       <Skills/>
+      <Projects/>
 
       <main className="pt-20">
         <section id="home" className="h-screen">Home</section>
