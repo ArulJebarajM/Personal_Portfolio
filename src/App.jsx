@@ -5,6 +5,7 @@ import Hero from "./components/Hero";
 import About from './components/About';
 import Skills from './components/skills';
 import Projects from './components/Projects';
+import Education from './components/Education';
 
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
       <About/>
       <Skills/>
       <Projects/>
+      <Education/>
 
       <main className="pt-20">
         <section id="home" className="h-screen">Home</section>
