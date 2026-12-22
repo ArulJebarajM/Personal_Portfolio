@@ -11,8 +11,8 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-linear-to-br from-slate-50 via-blue-50 to-cyan-50 min-h-screen flex items-center"
-    >
+     className="relative overflow-hidden bg-linear-to-br from-slate-50 via-blue-50 to-cyan-50 min-h-screen flex items-center"
+   >
       {/* Background Blur */}
       <div className="absolute -top-20 -left-20 w-72 h-72 rounded-full bg-blue-400/20 blur-3xl"></div>
 

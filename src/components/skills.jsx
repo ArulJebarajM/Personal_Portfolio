@@ -114,7 +114,8 @@ const Skills = () => {
   return (
     <section
       id="skills"
-      className="relative overflow-hidden bg-linear-to-b from-slate-50 via-white to-slate-50 py-28"
+     className="relative overflow-hidden bg-linear-to-b from-slate-50 via-white to-slate-50 py-28"
+
     >
       {/* Background Blur */}
       <div className="absolute -left-24 top-20 h-72 w-72 rounded-full bg-blue-200/30 blur-3xl"></div>

@@ -1,63 +1,83 @@
 export const projects = [
   {
-    id: 1,
-    title: "MERN User Management System",
-    category: "Full Stack",
-    status: "Completed",
-    image: "/Projects/user-management.png",
+  id: 1,
+  title: "MERN User Management System",
+  category: "Full Stack",
+  status: "Completed",
+  image: "/Projects/user-management.png",
 
-    description:
-      "A full-stack MERN application featuring secure JWT authentication, role-based authorization, CRUD operations, dashboard analytics, pagination, search, filtering, and responsive UI.",
+  description:
+    "A modern full-stack MERN user management application featuring user registration, CRUD operations, role-based authorization, dashboard analytics, real-time search, sorting, pagination, form validation, and a responsive user interface.",
 
-    technologies: [
-      "React",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "JWT",
-      "Tailwind CSS",
-    ],
+  technologies: [
+    "React",
+    "JavaScript",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Mongoose",
+    "Vite",
+    "React Router",
+    "Axios",
+    "CSS3",
+  ],
 
-    features: [
-      "JWT Authentication",
-      "Role-Based Access",
-      "Dashboard Analytics",
-      "CRUD Operations",
-    ],
+  features: [
+    "User Registration",
+    "User CRUD Operations",
+    "Role-Based Authorization",
+    "Dashboard Analytics",
+    "User Search & Filtering",
+    "Sorting & Pagination",
+    "Form Validation",
+    "Responsive Design",
+    "REST API Integration",
+  ],
 
-    github: "https://github.com/ArulJebarajM/User-ManagementApp",
+  github:
+    "https://github.com/ArulJebarajM/User-ManagementApp",
 
-    live: "https://your-demo-link.com",
-  },
-
+  live: "https://user-managementapp-frontend.onrender.com",
+},
   {
-    id: 2,
-    title: "React E-Commerce Website",
-    category: "Frontend",
-    status: "Completed",
-    image: "/Projects/ecommerce.png",
+  id: 2,
+  title: "ShopEase E-Commerce Website",
+  category: "Full Stack",
+  status: "Completed",
+  image: "/Projects/ecommerce.png",
 
-    description:
-      "Modern e-commerce frontend built with reusable React components, routing, responsive layouts, shopping cart, and clean UI/UX.",
+  description:
+    "A modern full-stack MERN e-commerce application featuring product browsing, search and filtering, shopping cart, user authentication, order management, order tracking, email notifications, and admin product management with a responsive user interface.",
 
-    technologies: [
-      "React",
-      "JavaScript",
-      "Tailwind CSS",
-      "React Router",
-    ],
+  technologies: [
+    "React",
+    "JavaScript",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Mongoose",
+    "Vite",
+    "Nodemailer",
+    "Brevo SMTP",
+  ],
 
-    features: [
-      "Reusable Components",
-      "Responsive Design",
-      "Shopping Cart",
-      "Routing",
-    ],
+  features: [
+    "Product Search & Filtering",
+    "Shopping Cart Management",
+    "User Authentication",
+    "Order Management",
+    "Order Tracking",
+    "Email Notifications",
+    "Admin Product Management",
+    "Responsive Design",
+    "REST API Integration",
+  ],
 
-    github: "https://github.com/ArulJebarajM/forever-ecommerce",
+  github:
+    "https://github.com/ArulJebarajM/ecommerce-website--shopease",
 
-    live: "https://your-demo-link.com",
-  },
+  live: "https://your-demo-link.com",
+},
 
   {
     id: 3,
